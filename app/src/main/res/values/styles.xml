@@ -1,0 +1,19 @@
+<resources>
+    <!-- 2026-11-01: explicit dark palette also keeps editor/queue/log dialogs readable in phone light mode. -->
+    <style name="Theme.SLmusic" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0E1014</item>
+        <item name="android:navigationBarColor">#0E1014</item>
+        <item name="android:windowBackground">#0E1014</item>
+        <item name="colorPrimary">#8AB4F8</item>
+        <item name="colorSecondary">#8AB4F8</item>
+        <item name="colorSurface">#15181D</item>
+        <item name="colorOnSurface">#ECEEF2</item>
+        <item name="colorOnSurfaceVariant">#B4BAC4</item>
+        <item name="android:textColorPrimary">#ECEEF2</item>
+        <item name="android:textColorSecondary">#B4BAC4</item>
+        <item name="android:textColorHint">#B4BAC4</item>
+        <item name="android:colorAccent">#8AB4F8</item>
+    </style>
+</resources>

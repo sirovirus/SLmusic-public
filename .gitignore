@@ -1,0 +1,19 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.apk
+*.jks
+*.keystore
+backup8/
+# Keep the browser UI sources even if a parent ignore rule excludes browser/
+!app/src/main/java/com/siroloki/slmusic/ui/browser/
+!app/src/test/java/com/siroloki/slmusic/ui/browser/
+
+# 2026-12-04 GitHub 업로드: 비밀값·산출물 제외
+.env
+.env.*
+*.aab
+*.exe
+*.zip
+*.bak*

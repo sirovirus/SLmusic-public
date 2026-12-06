@@ -1,0 +1,3 @@
+-keep class org.videolan.** { *; }
+-keep class com.hierynomus.** { *; }
+-keep class * extends androidx.room.RoomDatabase

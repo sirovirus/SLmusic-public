@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape><solid android:color="#0E1014"/><size android:width="320dp" android:height="180dp"/></shape></item>
+    <item android:width="96dp" android:height="96dp" android:gravity="center" android:drawable="@drawable/ic_music"/>
+</layer-list>

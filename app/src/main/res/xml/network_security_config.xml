@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2026-11-01: system CAs only. No domain-config: with one, RootTrustManager rejects
+     hostname-less trust checks (TLS failure on CA-signed WebDAV). Cleartext is needed for
+     WebDAV on port 80 (http) and the 127.0.0.1 stream proxy. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors><certificates src="system"/></trust-anchors>
+    </base-config>
+</network-security-config>
